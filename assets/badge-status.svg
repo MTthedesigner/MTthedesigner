@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 28" width="156" height="28">
+  <rect x="0" y="0" width="156" height="28" fill="#1E242E" />
+  <rect x="2" y="2" width="152" height="24" fill="#090B0E" />
+  <rect x="2" y="2" width="64" height="24" fill="#141923" />
+  <text x="34" y="18" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#94A3B8">STATUS</text>
+  
+  <rect x="76" y="11" width="6" height="6" fill="#F59E0B">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite" />
+  </rect>
+  <text x="90" y="18" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#F59E0B">BUILDING</text>
+</svg>
