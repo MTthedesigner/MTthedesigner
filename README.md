@@ -1,17 +1,19 @@
 <div align="center">
-  <!-- Apró animált retro üdvözlés -->
+  <!-- Retro animált üdvözlés -->
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&height=45&lines=Hello+world!+I'm+MTthedesigner;Visual+Thinker+%26+Developer;Crafting+code+%26+pixels" alt="Typing Animation" />
+  
+  <br />
+
+  <!-- A csodás új pixel art kuckód -->
+  <img src="./assets/pixel-workspace.png" alt="MTthedesigner's pixel workspace" width="100%" style="max-width: 500px; border-radius: 12px; border: 2px solid #1E242E;" />
+  <br />
+  <sub><i>"Dimly lit, highly productive night shift."</i></sub>
 </div>
 
 <br />
 
-<table>
-  <tr>
-    <!-- BAL OLDAL: BEMUTATKOZÁS ÉS INFÓK -->
-    <td width="60%" valign="top" style="border: none;">
-
-      ### `01` // The Core
-      I’m a developer & visual designer focused on building minimalist interfaces, resilient backends, and intelligent systems. Obsessed with clean pixels and efficient logic.
+### `01` // The Core
+I’m a developer & visual designer focused on building minimalist interfaces, resilient backends, and intelligent systems. Obsessed with clean pixels and efficient logic.
 
       ```text
       🧑‍💻 Role      :: Developer & Designer
