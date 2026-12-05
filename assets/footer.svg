@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 76" width="840" height="76" fill="none">
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="838" height="74" rx="12" />
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="74" rx="12" fill="#090B0E" stroke="#1E242E" stroke-width="1.2" />
+
+  <g clip-path="url(#footerClip)">
+    
+    <path fill="#F59E0B" fill-opacity="0.08">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+          M0,48 C210,24 420,68 630,44 C735,32 790,46 840,48 L840,76 L0,76 Z;
+          M0,44 C210,68 420,24 630,50 C735,62 790,40 840,44 L840,76 L0,76 Z;
+          M0,48 C210,24 420,68 630,44 C735,32 790,46 840,48 L840,76 L0,76 Z
+        " />
+    </path>
+
+    
+    <path fill="#38BDF8" fill-opacity="0.06">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite" values="
+          M0,54 C240,70 480,32 720,56 C780,62 815,52 840,54 L840,76 L0,76 Z;
+          M0,52 C240,34 480,70 720,46 C780,40 815,54 840,52 L840,76 L0,76 Z;
+          M0,54 C240,70 480,32 720,56 C780,62 815,52 840,54 L840,76 L0,76 Z
+        " />
+    </path>
+  </g>
+
+  <text x="420" y="42" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#8A94A6" letter-spacing="0.6">
+    Simplicity is about subtracting the obvious and adding the meaningful.
+  </text>
+</svg>
