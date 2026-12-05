@@ -10,10 +10,9 @@
   <!-- Lebegő sötét bió-kártya -->
   <pre>
     ⚡ Developer &amp; Designer • Visual Thinker
-    💻 TypeScript • React • Node.js • Go • Rust • C++
+    💻 TypeScript • React • Node.js • Html • Javascript • C++
     🧠 Python • AI &amp; Data • System Architecture
     🎨 Minimalist UI • Pixel Art • Clean Code • Music
-    🌙 Building things late at night with coffee &amp; a sleeping cat
   </pre>
 
   <br />
