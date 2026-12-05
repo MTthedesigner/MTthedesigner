@@ -1,65 +1,52 @@
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mtthedesigner"><img src="https://www.gitskins.com/api/section/hero?username=mtthedesigner&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F71938797%3Fu%3D09d64273fad0d17901648364a9b973bf4c29860b%26v%3D4" alt="mtthedesigner hero visual" /></a>
-</p>
+<div align="center">
 
-<p align="center"><b>MTthedesigner</b> · Frontend or full-stack engineer<br/><sub>Creator of Python Tanulóműhely</sub></p>
+# MTthedesigner
 
-<p align="center"><a href="https://github.com/mtthedesigner">GitHub</a></p>
+**Developer & Visual Thinker** — *crafting clean interfaces, resilient backends, and intelligent systems.*
 
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
+<a href="https://github.com/MTthedesigner">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3200&pause=1200&color=8B949E&center=true&vCenter=true&width=520&height=32&lines=Full-Stack+Web+%26+Systems+Engineering;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Go+%C2%B7+Rust;Python+%C2%B7+AI+%26+Data+%C2%B7+C%2B%2B" alt="Typing SVG" />
+</a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=mtthedesigner&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F71938797%3Fu%3D09d64273fad0d17901648364a9b973bf4c29860b%26v%3D4" alt="mtthedesigner projects visual" />
-</p>
+</div>
 
-- [NEISS-adatkezel-s-pythonban](https://github.com/MTthedesigner/NEISS-adatkezel-s-pythonban) · ★ 0
-- [pythonmuhely](https://github.com/MTthedesigner/pythonmuhely) · ★ 0
-- [process-hollowing](https://github.com/MTthedesigner/process-hollowing) · ★ 0
+---
 
-</details>
+### `01` &nbsp; Stack
 
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
+<div align="center">
+  <br />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,nodejs,go,rust,cpp,py&perline=10&theme=dark" alt="Tech Stack" />
+  <br /><br />
+  <sub>
+    <b>Frontend:</b> TypeScript · JavaScript · React · HTML · CSS &nbsp;|&nbsp;
+    <b>Backend & Systems:</b> Node.js · Go · Rust · C++ &nbsp;|&nbsp;
+    <b>AI & Data:</b> Python
+  </sub>
+</div>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=mtthedesigner&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F71938797%3Fu%3D09d64273fad0d17901648364a9b973bf4c29860b%26v%3D4" alt="mtthedesigner stack visual" />
-</p>
+<br />
 
-</details>
+### `02` &nbsp; Selected Work
 
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Project Alpha** | Minimalist web application with real-time state sync and clean UI architecture. | `TypeScript` `React` `Node.js` | [View ↗](https://github.com/MTthedesigner) |
+| **Project Beta** | High-throughput concurrent CLI & microservice engine built for low latency. | `Rust` `Go` | [View ↗](https://github.com/MTthedesigner) |
+| **Project Gamma** | Lightweight data pipeline and inference wrapper for local AI workflows. | `Python` `C++` | [View ↗](https://github.com/MTthedesigner) |
 
-<b>3</b> public repositories, <b>0</b> stars, <b>32</b> contributions in the last year, a longest streak of <b>2</b> days and <b>1</b> followers.
+<br />
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=mtthedesigner&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F71938797%3Fu%3D09d64273fad0d17901648364a9b973bf4c29860b%26v%3D4" alt="mtthedesigner stats visual" />
-</p>
+### `03` &nbsp; Activity & Metrics
 
-</details>
+<div align="center">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=MTthedesigner&show_icons=true&hide_title=true&bg_color=0d1117&border_color=30363d&text_color=8b949e&icon_color=e6edf3&ring_color=e6edf3&count_private=true" alt="GitHub Stats" />
+  &nbsp;
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MTthedesigner&layout=compact&hide_title=true&bg_color=0d1117&border_color=30363d&text_color=8b949e&langs_count=6" alt="Top Languages" />
+</div>
 
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
+<br />
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mtthedesigner&theme=neon" alt="mtthedesigner contribution activity" />
-</p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=mtthedesigner&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F71938797%3Fu%3D09d64273fad0d17901648364a9b973bf4c29860b%26v%3D4" alt="mtthedesigner social visual" />
-</p>
-
-</details>
-
-<p align="center"><sub>MTthedesigner · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mtthedesigner">GitSkins</a></sub></p>
+<div align="center">
+  <sub><i>"Simplicity is about subtracting the obvious and adding the meaningful."</i></sub>
+</div>
